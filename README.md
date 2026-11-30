@@ -15,7 +15,7 @@
 (Примечание: W.I.P. — работа в процессе, (18+) — контент для взрослых)
 
 	125: Milo Sie Poznac - W.I.P.
-	125: EatEmAll - W.I.P. (25%)
+	125: EatEmAll - W.I.P. (45% - версия 0.1.142)
 	125: Parazity - W.I.P.
 	255: Rekonstrukcja - W.I.P.
 	1986: Laekost po wojnu - W.I.P.
