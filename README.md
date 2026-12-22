@@ -14,21 +14,14 @@
 
 (Примечание: W.I.P. — работа в процессе, (18+) — контент для взрослых)
 
-	125: Milo Sie Poznac - W.I.P.
-	125: EatEmAll - W.I.P. (15%)
-	125: Parazity - W.I.P.
-	255: Rekonstrukcja - W.I.P.
-	1986: Laekost po wojnu - W.I.P.
-	1986: Kittu po wojnu - W.I.P.
-	1989 Kasselgauz: Lapca (18+) - W.I.P.
-	1990: Krasnograd (18+) - W.I.P.
-	1999 - W.I.P.
+	125: Milo Sie Poznac - W.I.P.     новелла
+	125: EatEmAll (21+) - W.I.P. (15%)
+	125: Parazity (21+) - W.I.P.
+	255: Rekonstrukcja - W.I.P.     новелла
+	1986: Laekost po wojnu - W.I.P.     новелла
+	1986: Kittu po wojnu - W.I.P.     новелла
+	1990: Krasnograd (18+) - W.I.P.     новелла
 	2004: ZOV - W.i.P. (85% - версия 1.2.2.1)
-	2006 Faansatt: Kowak (18+) - W.I.P.
-	2010 - W.I.P.
-	2016 - W.I.P.
-	2020 - W.I.P.
-	5600: Koniec Alfedru - W.I.P
 
 
 Википедия является основой всей фиктивной вселенной и несет в себе цель хранить все данные о ней. Авторское и интеллектуальное право принадлежит Blyskawica GameDev AKA BLSKDEV.
