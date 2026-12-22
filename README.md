@@ -15,7 +15,7 @@
 (Примечание: W.I.P. — работа в процессе, (18+) — контент для взрослых)
 
 	125: Milo Sie Poznac - W.I.P.
-	125: EatEmAll - W.I.P. (45% - версия 0.1.142)
+	125: EatEmAll - W.I.P. (15%)
 	125: Parazity - W.I.P.
 	255: Rekonstrukcja - W.I.P.
 	1986: Laekost po wojnu - W.I.P.
@@ -23,7 +23,7 @@
 	1989 Kasselgauz: Lapca (18+) - W.I.P.
 	1990: Krasnograd (18+) - W.I.P.
 	1999 - W.I.P.
-	2004: ZVO - W.i.P. (35%)
+	2004: ZOV - W.i.P. (85% - версия 1.2.2.1)
 	2006 Faansatt: Kowak (18+) - W.I.P.
 	2010 - W.I.P.
 	2016 - W.I.P.
